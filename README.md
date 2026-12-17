@@ -1,5 +1,7 @@
 # Sonorus für Linux
 
+Dieses Projekt ist gevibecodet: Der Code wurde mit KI (Claude Code) geschrieben.
+
 Desktop-Client für [Sonorus](https://github.com/flopsyan/sonorus), den selbst
 gehosteten Mediaplayer: die Web-App in einem eigenen Fenster, mit Eintrag im
 Anwendungsmenü und Medientasten. Der Client braucht einen laufenden
